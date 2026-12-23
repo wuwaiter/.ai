@@ -1,0 +1,7 @@
+{
+  "name": "wade-ai",
+  "description": "Wade personal skills library, packaged as a plugin only so claude plugin eval can load it",
+  "version": "0.1.0",
+  "author": { "name": "Wade" },
+  "skills": ["./.skills/"]
+}

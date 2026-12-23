@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: sa-loop-trigger
+expected_outcome: |
+  明確要求 SA loop，應先確認角色與順序再開始

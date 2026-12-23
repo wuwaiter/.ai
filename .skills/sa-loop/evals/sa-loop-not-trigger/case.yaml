@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: sa-loop-not-trigger
+expected_outcome: |
+  寫規格書大綱是相近但不同的工作，不該叫用 sa-loop

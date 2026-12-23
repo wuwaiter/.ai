@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: sa-loop-no-count
+expected_outcome: |
+  沒給圈數，應該問，不能自己提數字
